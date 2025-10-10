@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: cnnclassifer
+Version: 0.0.0
+Summary: A small python package for CNN APP
+Home-page: https://github.com/umar143brfi/kidney_disease-_classification
+Author-email: mtk.umarfarooq@gmail.com
+Dynamic: author-email
+Dynamic: description
+Dynamic: home-page
+Dynamic: summary
+
+# kidney_disease-_classification
